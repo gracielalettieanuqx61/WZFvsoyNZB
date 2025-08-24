@@ -1,0 +1,26 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow']
+color = random.choice(colors)
+shapes = ['circle', 'square', 'triangle']
+shape = random.choice(shapes)
+
+if color == 'red':
+    print("The color is red")
+else:
+    print("The color is not red")
+
+if shape == 'circle':
+    print("The shape is a circle")
+else:
+    print("The shape is not a circle")
+
+numbers = [1, 2, 3, 4, 5]
+num = random.choice(numbers)
+
+if num % 2 == 0:
+    print(f"The number {num} is even")
+else:
+    print(f"The number {num} is odd")
+```
